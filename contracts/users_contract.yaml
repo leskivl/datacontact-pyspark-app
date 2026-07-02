@@ -1,0 +1,15 @@
+dataset: "users_silver"
+version: "1.0.0"
+columns:
+  id:
+    type: "string"
+    nullable: false
+  email:
+    type: "string"
+    nullable: false
+  age:
+    type: "integer"
+    nullable: true
+quality_rules:
+  age_check: "age >= 18 OR age IS NULL"
+  email_check: "email LIKE '%@%.%'"
